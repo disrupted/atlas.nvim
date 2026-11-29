@@ -875,12 +875,13 @@ https://github.com/emrearmagan/atlas.nvim/blob/main/lua/atlas/ui/highlights.lua
         In descriptions and comments, `#` completes issues and pull requests,
         `@` mentions people and `:` inserts emoji. GitLab and Azure DevOps use
         `!` for merge requests and pull requests. Both list recently updated
-        items first. On GitHub, typing a word after `#` also searches titles,
-        and typing a number looks up that issue or pull request. Atlas
-        provides these through an in-process language server named "atlas".
-        Issue and pull request items also carry their status icon and its
-        highlight group in the keys blink.cmp (`kind_icon`, `kind_hl`) and
-        nvim-cmp (`cmp.kind_text`, `cmp.kind_hl_group`) read.
+        items first. Typing a word also searches titles, and typing a number
+        looks up that issue or pull request. Azure DevOps pull requests only
+        support the number lookup. Atlas provides these through an in-process
+        language server named "atlas". Issue and pull request items also carry
+        their status icon and its highlight group in the keys blink.cmp
+        (`kind_icon`, `kind_hl`) and nvim-cmp (`cmp.kind_text`,
+        `cmp.kind_hl_group`) read.
 
 :Atlas create issue [provider|.]
         Create an issue. Without a provider, it uses the only one that can
