@@ -863,14 +863,14 @@ https://github.com/emrearmagan/atlas.nvim/blob/main/lua/atlas/ui/highlights.lua
 
                                                         *atlas-completion*
         In descriptions and comments, `#` completes issues and pull requests,
-        `@` mentions people and `:` inserts emoji. On GitHub, `#` lists recent
+        `@` mentions people and `:` inserts emoji. References list recent
         items. Typing a word also searches titles, and typing a number looks
-        up that item. Atlas serves these from a built-in language server
-        named "atlas", so completion plugins show them through their LSP
-        source. Without one, Atlas uses |vim.lsp.completion|. References show
-        a status icon in the kind column, colored in blink.cmp and the
-        built-in completion. Other plugins can read it from the `kind_icon`
-        and `kind_hl` item fields.
+        up that item. Azure pull requests only support the number lookup.
+        Atlas serves these from a built-in language server named "atlas", so
+        completion plugins show them through their LSP source. Without one,
+        Atlas uses |vim.lsp.completion|. References show a status icon in the
+        kind column, colored in blink.cmp and the built-in completion. Other
+        plugins can read it from the `kind_icon` and `kind_hl` item fields.
 
 :Atlas create issue [provider|.]
         Create an issue. Without a provider, it uses the only one that can
